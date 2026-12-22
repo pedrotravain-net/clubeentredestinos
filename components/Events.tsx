@@ -15,17 +15,6 @@ type Event = {
 
 const events: Event[] = [
   {
-    title: 'Bordado e Cookies',
-    theme: 'Memórias que vivemos, memórias que queremos criar.',
-    date: '28 de novembro',
-    weekday: 'Sábado',
-    time: '14h às 17h',
-    location: 'Fava Fava',
-    desc: 'Uma experiência de bordado com cookies. Teremos a opção de bordar em foto ou bordar no tecido com moldura de acrílico.',
-    tag: 'Próximo',
-    image: '/images/evento-bordado.png',
-  },
-  {
     title: 'Vela com Drink',
     theme: 'Aromas que Guardam Memórias de Viagem',
     date: '13 de dezembro',
@@ -44,7 +33,7 @@ const events: Event[] = [
     time: 'Final da tarde',
     location: 'Local a confirmar',
     desc: 'Um fim de tarde de cinema, boa companhia e journaling para sonhar, planejar e registrar as próximas viagens e versões de si.',
-    tag: 'Em breve',
+    tag: 'Próximo',
     image: '/images/evento-cinema.webp',
   },
   {

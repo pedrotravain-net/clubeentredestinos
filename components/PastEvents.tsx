@@ -58,6 +58,17 @@ const pastEvents = [
       { src: '/images/jantar-4.jpg', alt: 'Mesa do Jantar às Cegas com as participantes' },
     ],
   },
+  {
+    title: 'Bordado e Cookies',
+    date: '28 de novembro de 2026',
+    location: 'Fava Fava',
+    photos: [
+      { src: '/images/bordado-1.jpg', alt: 'Grupo do Bordado e Cookies com os bordados em foto' },
+      { src: '/images/bordado-3.jpg', alt: 'Mulheres bordando no encontro decorado para o Natal' },
+      { src: '/images/bordado-4.jpg', alt: 'Bordando a foto com linha no Bordado e Cookies' },
+      { src: '/images/bordado-2.jpg', alt: 'Amigas no Bordado e Cookies' },
+    ],
+  },
 ]
 
 function EventGallery({ event }: { event: typeof pastEvents[0] }) {
@@ -160,7 +171,7 @@ export default function PastEvents() {
         {/* Números */}
         <div className="grid grid-cols-3 gap-8 max-w-2xl mx-auto text-center border-t border-blush/15 mt-16 pt-14">
           <div>
-            <p className="font-serif text-5xl md:text-6xl text-blush font-semibold mb-2">5</p>
+            <p className="font-serif text-5xl md:text-6xl text-blush font-semibold mb-2">6</p>
             <p className="font-sans text-xs tracking-[0.25em] uppercase text-cream/40">encontros</p>
           </div>
           <div>
