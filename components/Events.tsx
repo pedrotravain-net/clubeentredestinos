@@ -15,17 +15,6 @@ type Event = {
 
 const events: Event[] = [
   {
-    title: 'Vela com Drink',
-    theme: 'Aromas que Guardam Memórias de Viagem',
-    date: '13 de dezembro',
-    weekday: 'Domingo',
-    time: '8h',
-    location: 'Sweet — R. Catumbi, 159 (esq. Rodolfo José Pinho)',
-    desc: 'Uma manhã para criar sua própria vela aromática, brindar com um drink e conversar sobre os aromas que nos transportam para outros lugares.',
-    tag: 'Em breve',
-    image: '/images/evento-vela.webp',
-  },
-  {
     title: 'Cineminha com Journaling',
     theme: 'Grandes Planos, Boas Histórias',
     date: '24 de janeiro de 2027',
