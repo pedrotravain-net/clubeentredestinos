@@ -63,9 +63,9 @@ const pastEvents = [
     date: '28 de novembro de 2026',
     location: 'Fava Fava',
     photos: [
+      { src: '/images/bordado-4.jpg', alt: 'Bordando a foto com linha no Bordado e Cookies' },
       { src: '/images/bordado-1.jpg', alt: 'Grupo do Bordado e Cookies com os bordados em foto' },
       { src: '/images/bordado-3.jpg', alt: 'Mulheres bordando no encontro decorado para o Natal' },
-      { src: '/images/bordado-4.jpg', alt: 'Bordando a foto com linha no Bordado e Cookies' },
       { src: '/images/bordado-2.jpg', alt: 'Amigas no Bordado e Cookies' },
     ],
   },
@@ -74,9 +74,9 @@ const pastEvents = [
     date: '13 de dezembro de 2026',
     location: 'Sweet',
     photos: [
+      { src: '/images/vela-3.jpg', alt: 'Amigas no Vela com Drink' },
       { src: '/images/vela-1.jpg', alt: 'Grupo do Vela com Drink' },
       { src: '/images/vela-2.jpg', alt: 'Mesa montada para a oficina de velas aromáticas' },
-      { src: '/images/vela-3.jpg', alt: 'Vela com Drink — criação das velas' },
       { src: '/images/vela-4.jpg', alt: 'Encontro Vela com Drink' },
     ],
   },

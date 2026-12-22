@@ -17,7 +17,7 @@ const events: Event[] = [
   {
     title: 'Cineminha com Journaling',
     theme: 'Grandes Planos, Boas Histórias',
-    date: '24 de janeiro de 2027',
+    date: '10 ou 24 de janeiro de 2027',
     weekday: 'Domingo',
     time: 'Final da tarde',
     location: 'Local a confirmar',
